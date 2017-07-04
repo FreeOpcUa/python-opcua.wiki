@@ -1,11 +1,11 @@
 ## Supported Features
 
-| __**Service**__             |                                 | Server               | Client               | Comment              |
+| __**Service**__             |                            | Server               | Client               | Comment              |
 |:----------------------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
 | Discovery Service Set       |                                 |                      |                      |                      |
-|                             | FindServers()                   |                      |                      |                      |
-|                             | GetEndpoints()                  |                      |                      |                      |
-|                             | RegisterServer()                |                      |                      |                      |
+|                             | FindServers()    |  :white_check_mark:  |   :white_check_mark:      |                      
+|                             | GetEndpoints()   |   :white_check_mark: | :white_check_mark:   |                      |
+|                             | RegisterServer()   |                      |                      |                      |
 | Secure Channel Service Set  |                                 |                      |                      |                      |
 |                             | OpenSecureChannel()             |                      |                      |                      |
 |                             | CloseSecureChannel()            |                      |                      |                      |
@@ -47,8 +47,8 @@
 |                             | SetPublishingMode()             |                      |                      |                      |
 |                             | Publish()                       |                      |                      |                      |
 |                             | Republish()                     |                      |                      |                      |
-|                             | DeleteSubscriptions()           |                      |                      |                      |
-|                             | TransferSubscriptions()         |                      |                      |                      |
+|                             | DeleteSubscriptions()           |    |   |                      |
+|                             | TransferSubscriptions()         | :new_moon:                     |   :new_moon:                   |                      |
 
 |                             |                                 |                      |                      |                      |
 |:----------------------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
