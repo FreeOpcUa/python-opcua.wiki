@@ -1,56 +1,56 @@
 ## Supported Features
 
 | __**Service**__             |                            | Server               | Client               | Comment              |
-|:----------------------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
+|:----------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
 | Discovery       |                                 |                      |                      |                      |
-|                             | FindServers()    |  :white_check_mark:  |   :white_check_mark:      |                      
-|                             | GetEndpoints()   |   :white_check_mark: | :white_check_mark:   |                      |
-|                             | RegisterServer()   |                      |                      |                      |
+|                 | FindServers()    |  :white_check_mark:  |   :white_check_mark:      |                      
+|                 | GetEndpoints()   |   :white_check_mark: | :white_check_mark:   |                      |
+|                 | RegisterServer()   |                      |                      |                      |
 | Secure Channel  |                                 |                      |                      |                      |
-|                             | OpenSecureChannel()             |                      |                      |                      |
-|                             | CloseSecureChannel()            |                      |                      |                      |
+|                 | OpenSecureChannel()             |                      |                      |                      |
+|                 | CloseSecureChannel()            |                      |                      |                      |
 | Session         |                                 |                      |                      |                      |
-|                             | CreateSession()                 |                      |                      |                      |
-|                             | CloseSession()                  |                      |                      |                      |
-|                             | ActivateSession()               |                      |                      |                      |
-|                             | Cancel()                        |                      |                      |                      |
+|                 | CreateSession()                 |                      |                      |                      |
+|                 | CloseSession()                  |                      |                      |                      |
+|                 | ActivateSession()               |                      |                      |                      |
+|                 | Cancel()                        |                      |                      |                      |
 | Node Management |                                 |                      |                      |                      |
-|                             | AddNodes()                      |                      |                      |                      |
-|                             | AddReferences()                 |                      |                      |                      |
-|                             | DeleteNodes()                   |                      |                      |                      |
-|                             | DeleteReferences()              |                      |                      |                      |
+|                 | AddNodes()                      |                      |                      |                      |
+|                 | AddReferences()                 |                      |                      |                      |
+|                 | DeleteNodes()                   |                      |                      |                      |
+|                 | DeleteReferences()              |                      |                      |                      |
 | View            |                                 |                      |                      |                      |
-|                             | Browse()                        |                      |                      |                      |
-|                             | BrowseNext()                    |                      |                      |                      |
-|                             | TranslateBrowsePathsToNodeIds() |                      |                      |                      |
-|                             | RegisterNodes()                 |                      |                      |                      |
-|                             | UnregisterNodes()               |                      |                      |                      |
+|                 | Browse()                        |                      |                      |                      |
+|                 | BrowseNext()                    |                      |                      |                      |
+|                 | TranslateBrowsePathsToNodeIds() |                      |                      |                      |
+|                 | RegisterNodes()                 |                      |                      |                      |
+|                 | UnregisterNodes()               |                      |                      |                      |
 | Query           |                                 |                      |                      |                      |
-|                             | QueryFirst()                    |                      |                      |                      |
-|                             | QueryNext()                     |                      |                      |                      |
+|                 | QueryFirst()                    |                      |                      |                      |
+|                 | QueryNext()                     |                      |                      |                      |
 | Attribute       |                                 |                      |                      |                      |
-|                             | Read()                          |                      |                      |                      |
-|                             | Write()                         |                      |                      |                      |
-|                             | HistoryRead()                   |                      |                      |                      |
-|                             | HistoryUpdate()                 |                      |                      |                      |
+|                 | Read()                          |                      |                      |                      |
+|                 | Write()                         |                      |                      |                      |
+|                 | HistoryRead()                   |                      |                      |                      |
+|                 | HistoryUpdate()                 |                      |                      |                      |
 | Method          |                                 |                      |                      |                      |
-|                             | Call()                          |                      |                      |                      |
+|                 | Call()                          |                      |                      |                      |
 | MonitoredItems  |                                 |                      |                      |                      |
-|                             | CreateMonitoredItems()          |                      |                      |                      |
-|                             | DeleteMonitoredItems()          |                      |                      |                      |
-|                             | ModifyMonitoredItems()          |                      |                      |                      |
-|                             | SetMonitoringMode()             |                      |                      |                      |
-|                             | SetTriggering()                 |                      |                      |                      |
+|                 | CreateMonitoredItems()          |                      |                      |                      |
+|                 | DeleteMonitoredItems()          |                      |                      |                      |
+|                 | ModifyMonitoredItems()          |                      |                      |                      |
+|                 | SetMonitoringMode()             |                      |                      |                      |
+|                 | SetTriggering()                 |                      |                      |                      |
 | Subscription    |                                 |                      |                      |                      |
-|                             | CreateSubscription()            |                      |                      |                      |
-|                             | ModifySubscription()            |                      |                      |                      |
-|                             | SetPublishingMode()             |                      |                      |                      |
-|                             | Publish()                       |                      |                      |                      |
-|                             | Republish()                     |                      |                      |                      |
-|                             | DeleteSubscriptions()           |    |   |                      |
-|                             | TransferSubscriptions()         | :new_moon:                     |   :new_moon:                   |                      |
+|                 | CreateSubscription()            |                      |                      |                      |
+|                 | ModifySubscription()            |                      |                      |                      |
+|                 | SetPublishingMode()             |                      |                      |                      |
+|                 | Publish()                       |                      |                      |                      |
+|                 | Republish()                     |                      |                      |                      |
+|                 | DeleteSubscriptions()           |                      |                      |                      |
+|                 | TransferSubscriptions()         | :new_moon:           |   :new_moon:         |                      |
 
-|                             |                                 |                      |                      |                      |
+|                 |                                 |                      |                      |                      |
 |:----------------------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
 | __**Transport Protocol**__  |                                 |                      |                      |                      |
 | **Transport**               |                                 | **Server**           | **Client**           | **Comment**          |
