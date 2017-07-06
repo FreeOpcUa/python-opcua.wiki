@@ -2,46 +2,46 @@
 
 | __**Service**__             |                            | Server               | Client               | Comment              |
 |:----------------------------|:--------------------------------|:--------------------:|:--------------------:|:---------------------|
-| Discovery Service Set       |                                 |                      |                      |                      |
+| Discovery       |                                 |                      |                      |                      |
 |                             | FindServers()    |  :white_check_mark:  |   :white_check_mark:      |                      
 |                             | GetEndpoints()   |   :white_check_mark: | :white_check_mark:   |                      |
 |                             | RegisterServer()   |                      |                      |                      |
-| Secure Channel Service Set  |                                 |                      |                      |                      |
+| Secure Channel  |                                 |                      |                      |                      |
 |                             | OpenSecureChannel()             |                      |                      |                      |
 |                             | CloseSecureChannel()            |                      |                      |                      |
-| Session Service Set         |                                 |                      |                      |                      |
+| Session         |                                 |                      |                      |                      |
 |                             | CreateSession()                 |                      |                      |                      |
 |                             | CloseSession()                  |                      |                      |                      |
 |                             | ActivateSession()               |                      |                      |                      |
 |                             | Cancel()                        |                      |                      |                      |
-| Node Management Service Set |                                 |                      |                      |                      |
+| Node Management |                                 |                      |                      |                      |
 |                             | AddNodes()                      |                      |                      |                      |
 |                             | AddReferences()                 |                      |                      |                      |
 |                             | DeleteNodes()                   |                      |                      |                      |
 |                             | DeleteReferences()              |                      |                      |                      |
-| View Service Set            |                                 |                      |                      |                      |
+| View            |                                 |                      |                      |                      |
 |                             | Browse()                        |                      |                      |                      |
 |                             | BrowseNext()                    |                      |                      |                      |
 |                             | TranslateBrowsePathsToNodeIds() |                      |                      |                      |
 |                             | RegisterNodes()                 |                      |                      |                      |
 |                             | UnregisterNodes()               |                      |                      |                      |
-| Query Service Set           |                                 |                      |                      |                      |
+| Query           |                                 |                      |                      |                      |
 |                             | QueryFirst()                    |                      |                      |                      |
 |                             | QueryNext()                     |                      |                      |                      |
-| Attribute Service Set       |                                 |                      |                      |                      |
+| Attribute       |                                 |                      |                      |                      |
 |                             | Read()                          |                      |                      |                      |
 |                             | Write()                         |                      |                      |                      |
 |                             | HistoryRead()                   |                      |                      |                      |
 |                             | HistoryUpdate()                 |                      |                      |                      |
-| Method Service Set          |                                 |                      |                      |                      |
+| Method          |                                 |                      |                      |                      |
 |                             | Call()                          |                      |                      |                      |
-| MonitoredItems Service Set  |                                 |                      |                      |                      |
+| MonitoredItems  |                                 |                      |                      |                      |
 |                             | CreateMonitoredItems()          |                      |                      |                      |
 |                             | DeleteMonitoredItems()          |                      |                      |                      |
 |                             | ModifyMonitoredItems()          |                      |                      |                      |
 |                             | SetMonitoringMode()             |                      |                      |                      |
 |                             | SetTriggering()                 |                      |                      |                      |
-| Subscription Service Set    |                                 |                      |                      |                      |
+| Subscription    |                                 |                      |                      |                      |
 |                             | CreateSubscription()            |                      |                      |                      |
 |                             | ModifySubscription()            |                      |                      |                      |
 |                             | SetPublishingMode()             |                      |                      |                      |
